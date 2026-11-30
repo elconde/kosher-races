@@ -1,14 +1,6 @@
 {
-  "generated": "2026-11-29T14:36:47Z",
+  "generated": "2026-11-30T17:29:55Z",
   "races": [
-    {
-      "date": "2026-11-29",
-      "name": "Kayla Grace Rooney 5K",
-      "dist": "5K",
-      "loc": "Bronx",
-      "url": "https://www.runningintheusa.com/details/192026",
-      "source": ""
-    },
     {
       "date": "2026-12-01",
       "name": "World AIDS Marathon",
@@ -1191,6 +1183,14 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/34180",
+      "source": ""
+    },
+    {
+      "date": "2027-10-17",
+      "name": "Get to the Point 5K",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/109191",
       "source": ""
     },
     {
