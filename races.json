@@ -1,14 +1,6 @@
 {
-  "generated": "2026-11-30T17:29:55Z",
+  "generated": "2026-12-02T00:30:28Z",
   "races": [
-    {
-      "date": "2026-12-01",
-      "name": "World AIDS Marathon",
-      "dist": "Marathon/HM/10K/5K",
-      "loc": "Queens",
-      "url": "https://www.runningintheusa.com/details/164180",
-      "source": ""
-    },
     {
       "date": "2026-12-05",
       "name": "Manhattanite Run",
@@ -323,6 +315,14 @@
     },
     {
       "date": "2027-02-14",
+      "name": "QDR For The Love of Queens 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/194777",
+      "source": "QDR"
+    },
+    {
+      "date": "2027-02-14",
       "name": "Immigrants Run NYC 5K Run/Walk",
       "dist": "5K",
       "loc": "Queens",
@@ -586,6 +586,14 @@
       "source": "NYRR"
     },
     {
+      "date": "2027-04-18",
+      "name": "The 7 Line 7K",
+      "dist": "7K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/178335",
+      "source": ""
+    },
+    {
       "date": "2027-04-24",
       "name": "Race to Cure Sarcoma",
       "dist": "5K",
@@ -635,6 +643,14 @@
     },
     {
       "date": "2027-05-01",
+      "name": "Bronx Bound SIS 5K",
+      "dist": "5K",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/194798",
+      "source": ""
+    },
+    {
+      "date": "2027-05-01",
       "name": "Run the Bronx",
       "dist": "10K/5K",
       "loc": "Bronx",
@@ -647,6 +663,14 @@
       "dist": "50K",
       "loc": "Bronx",
       "url": "https://www.runningintheusa.com/details/139351",
+      "source": ""
+    },
+    {
+      "date": "2027-05-01",
+      "name": "J Lew Memorial 5K Run",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/36560",
       "source": ""
     },
     {
@@ -683,6 +707,14 @@
     },
     {
       "date": "2027-05-08",
+      "name": "Mott Street Mile",
+      "dist": "1M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/194799",
+      "source": ""
+    },
+    {
+      "date": "2027-05-08",
       "name": "Run for Chocolate 5K/10K/13.1 NYC",
       "dist": "HM/10K/5K/1M",
       "loc": "Manhattan",
@@ -695,6 +727,14 @@
       "dist": "HM/5K",
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/31032",
+      "source": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "Veterans Everyday 5K",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/194800",
       "source": ""
     },
     {
@@ -864,6 +904,14 @@
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/139245",
       "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-06-18",
+      "name": "Juneteenth March 4M Run/Walk Roll",
+      "dist": "4M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/124638",
+      "source": ""
     },
     {
       "date": "2027-06-19",
@@ -1147,6 +1195,14 @@
     },
     {
       "date": "2027-10-02",
+      "name": "East Brooklyn 5K",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/64278",
+      "source": ""
+    },
+    {
+      "date": "2027-10-02",
       "name": "CHCF Hispanic Heritage 5K",
       "dist": "5K",
       "loc": "Queens",
@@ -1295,6 +1351,14 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/169110",
+      "source": ""
+    },
+    {
+      "date": "2027-11-25",
+      "name": "Queens Turkey Trot 5K Run/Walk",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/130126",
       "source": ""
     }
   ],
