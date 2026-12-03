@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T00:30:28Z",
+  "generated": "2026-12-03T05:41:37Z",
   "races": [
     {
       "date": "2026-12-05",
@@ -559,6 +559,14 @@
       "dist": "10K/5K",
       "loc": "Bronx",
       "url": "https://www.runningintheusa.com/details/113016",
+      "source": ""
+    },
+    {
+      "date": "2027-04-10",
+      "name": "JCOBANY 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/208064",
       "source": ""
     },
     {
