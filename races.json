@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T05:41:37Z",
+  "generated": "2026-12-04T06:24:59Z",
   "races": [
     {
       "date": "2026-12-05",
@@ -634,6 +634,14 @@
       "source": "NYRR"
     },
     {
+      "date": "2027-04-24",
+      "name": "Dyspraxia DCD America 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/202236",
+      "source": ""
+    },
+    {
       "date": "2027-04-25",
       "name": "NYCRUNS Brooklyn Half Marathon",
       "dist": "HM",
@@ -779,6 +787,14 @@
     },
     {
       "date": "2027-05-15",
+      "name": "RBC Brooklyn Half",
+      "dist": "HM",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/13321",
+      "source": "NYRR"
+    },
+    {
+      "date": "2027-05-15",
       "name": "Footsteps for Progress 5K",
       "dist": "5K",
       "loc": "Queens",
@@ -808,14 +824,6 @@
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/199717",
       "source": ""
-    },
-    {
-      "date": "2027-05-22",
-      "name": "RBC Brooklyn Half",
-      "dist": "HM",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/13321",
-      "source": "NYRR"
     },
     {
       "date": "2027-05-23",
