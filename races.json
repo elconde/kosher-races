@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T06:24:59Z",
+  "generated": "2026-12-05T14:45:33Z",
   "races": [
     {
       "date": "2026-12-05",
@@ -192,6 +192,14 @@
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/47575",
       "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-01-10",
+      "name": "Van Cortlandt Park Winter 5K Series",
+      "dist": "5K",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/208327",
+      "source": ""
     },
     {
       "date": "2027-01-16",
@@ -431,6 +439,14 @@
       "dist": "HM/10K/5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/112087",
+      "source": ""
+    },
+    {
+      "date": "2027-03-13",
+      "name": "Spring Forward 5K at Prospect Park",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/208358",
       "source": ""
     },
     {
@@ -1058,6 +1074,14 @@
       "source": ""
     },
     {
+      "date": "2027-08-15",
+      "name": "Summertime 5K at Prospect Park",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/208270",
+      "source": ""
+    },
+    {
       "date": "2027-08-21",
       "name": "Rockaway Beach End Of Summer Marathon",
       "dist": "Marathon/HM/5K",
@@ -1088,6 +1112,14 @@
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/109007",
       "source": ""
+    },
+    {
+      "date": "2027-09-12",
+      "name": "NYCRUNS Squirrel Stampede 10K",
+      "dist": "10K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/175497",
+      "source": "NYCRUNS"
     },
     {
       "date": "2027-09-12",
@@ -1376,6 +1408,14 @@
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/130126",
       "source": ""
+    },
+    {
+      "date": "2027-12-04",
+      "name": "NYCRUNS Go Nuts For Donuts",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/58996",
+      "source": "NYCRUNS"
     }
   ],
   "hag_dates": {
