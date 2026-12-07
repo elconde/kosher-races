@@ -1,22 +1,6 @@
 {
-  "generated": "2026-12-06T14:44:33Z",
+  "generated": "2026-12-07T17:38:13Z",
   "races": [
-    {
-      "date": "2026-12-06",
-      "name": "PPTC 50 Mile Endurance Fest",
-      "dist": "50M",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/98313",
-      "source": ""
-    },
-    {
-      "date": "2026-12-06",
-      "name": "Queens Marathon",
-      "dist": "Marathon/HM",
-      "loc": "Queens",
-      "url": "https://www.runningintheusa.com/details/41307",
-      "source": ""
-    },
     {
       "date": "2026-12-12",
       "name": "NYRR Frosty 5K",
@@ -474,14 +458,6 @@
       "source": "NYRR"
     },
     {
-      "date": "2027-03-21",
-      "name": "NYC St. Patrick's 5K & 10K",
-      "dist": "10K/5K",
-      "loc": "Queens",
-      "url": "https://www.runningintheusa.com/details/195039",
-      "source": ""
-    },
-    {
       "date": "2027-03-27",
       "name": "Always Hope Easter Run NYC",
       "dist": "HM/10K/5K/1M",
@@ -555,6 +531,14 @@
     },
     {
       "date": "2027-04-10",
+      "name": "Amihan QDR Filipino Run",
+      "dist": "4M",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/208480",
+      "source": ""
+    },
+    {
+      "date": "2027-04-10",
       "name": "JCOBANY 5K",
       "dist": "5K",
       "loc": "Queens",
@@ -568,6 +552,14 @@
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/179471",
       "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-04-17",
+      "name": "Walk for Resilience 5K Run/Walk",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/196920",
+      "source": ""
     },
     {
       "date": "2027-04-17",
@@ -634,12 +626,28 @@
       "source": ""
     },
     {
+      "date": "2027-04-24",
+      "name": "Ridgewood Reservoir Run",
+      "dist": "3.5M",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/208483",
+      "source": ""
+    },
+    {
       "date": "2027-04-25",
       "name": "NYCRUNS Brooklyn Half Marathon",
       "dist": "HM",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/21654",
       "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-04-25",
+      "name": "Vaisakhi 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/172835",
+      "source": ""
     },
     {
       "date": "2027-05-01",
@@ -714,6 +722,14 @@
       "source": ""
     },
     {
+      "date": "2027-05-02",
+      "name": "QDR Spring Half Marathon",
+      "dist": "HM/10K/5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/196304",
+      "source": "QDR"
+    },
+    {
       "date": "2027-05-08",
       "name": "Mott Street Mile",
       "dist": "1M",
@@ -767,6 +783,14 @@
       "dist": "HM/5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/139048",
+      "source": ""
+    },
+    {
+      "date": "2027-05-09",
+      "name": "Run Hustle Run Mother's Day 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/198680",
       "source": ""
     },
     {
@@ -826,6 +850,14 @@
       "source": ""
     },
     {
+      "date": "2027-05-24",
+      "name": "Young Israel of Jamaica Estates L'Chaim 5K for Israel",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/184378",
+      "source": ""
+    },
+    {
       "date": "2027-05-29",
       "name": "Bronx CB6 5K for Diabetes Awareness",
       "dist": "5K",
@@ -839,6 +871,14 @@
       "dist": "5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/142963",
+      "source": ""
+    },
+    {
+      "date": "2027-06-03",
+      "name": "W!se 5K",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/184480",
       "source": ""
     },
     {
@@ -867,6 +907,14 @@
     },
     {
       "date": "2027-06-12",
+      "name": "The NYC Run Into Summer 5K at Central Park",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/199806",
+      "source": ""
+    },
+    {
+      "date": "2027-06-12",
       "name": "Brooklyn Pride LGBTQIA+ 5K Run",
       "dist": "5K",
       "loc": "Brooklyn",
@@ -887,6 +935,22 @@
       "dist": "HM",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/49709",
+      "source": ""
+    },
+    {
+      "date": "2027-06-13",
+      "name": "Cheryl Diamond NYC 5K Cancer Schlep Run/Walk",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/21344",
+      "source": ""
+    },
+    {
+      "date": "2027-06-13",
+      "name": "Summer Slushee 5K",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/198700",
       "source": ""
     },
     {
@@ -947,14 +1011,6 @@
     },
     {
       "date": "2027-06-20",
-      "name": "Cheryl Diamond NYC 5K Cancer Schlep Run/Walk",
-      "dist": "5K",
-      "loc": "Manhattan",
-      "url": "https://www.runningintheusa.com/details/21344",
-      "source": ""
-    },
-    {
-      "date": "2027-06-20",
       "name": "Dad Bod 5K & 10K",
       "dist": "10K/5K",
       "loc": "Queens",
@@ -995,10 +1051,34 @@
     },
     {
       "date": "2027-07-11",
+      "name": "Run The City 5K",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/208493",
+      "source": ""
+    },
+    {
+      "date": "2027-07-11",
       "name": "The Nostalgic 90's 5K and 5 Mile Run/Walk",
       "dist": "5M/5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/184530",
+      "source": ""
+    },
+    {
+      "date": "2027-07-14",
+      "name": "Bronx Burners Bodega 1600M",
+      "dist": "1.6M",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/208494",
+      "source": ""
+    },
+    {
+      "date": "2027-07-17",
+      "name": "Miles for the Future 5K",
+      "dist": "5K",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/198702",
       "source": ""
     },
     {
@@ -1090,6 +1170,22 @@
       "source": ""
     },
     {
+      "date": "2027-09-11",
+      "name": "Patriots & Paws 5K",
+      "dist": "5K",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/201656",
+      "source": ""
+    },
+    {
+      "date": "2027-09-11",
+      "name": "QDR Astoria Mile",
+      "dist": "1M",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/204980",
+      "source": "QDR"
+    },
+    {
       "date": "2027-09-12",
       "name": "NYCRUNS Squirrel Stampede 10K",
       "dist": "10K",
@@ -1143,6 +1239,14 @@
       "dist": "HM",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/78195",
+      "source": ""
+    },
+    {
+      "date": "2027-09-19",
+      "name": "Fundacion Ser Feliz 5K Run/Walk",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/202497",
       "source": ""
     },
     {
@@ -1234,6 +1338,22 @@
       "source": ""
     },
     {
+      "date": "2027-10-02",
+      "name": "Rockaway Beach 5K Run/Walk",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/206032",
+      "source": ""
+    },
+    {
+      "date": "2027-10-03",
+      "name": "To the Bridge and Back with Extreme Kids 4 Miles",
+      "dist": "4M",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/208497",
+      "source": ""
+    },
+    {
       "date": "2027-10-03",
       "name": "Catch a Cure 5K Walk Run",
       "dist": "5K",
@@ -1242,11 +1362,27 @@
       "source": ""
     },
     {
+      "date": "2027-10-03",
+      "name": "Victoria's 5K Run/Walk for Life",
+      "dist": "5K/1M",
+      "loc": "Staten Island",
+      "url": "https://www.runningintheusa.com/details/124874",
+      "source": ""
+    },
+    {
       "date": "2027-10-10",
       "name": "Brooklynite Fall 10K and 5K",
       "dist": "10K/5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/176809",
+      "source": ""
+    },
+    {
+      "date": "2027-10-10",
+      "name": "Enabled 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/195451",
       "source": ""
     },
     {
@@ -1290,6 +1426,14 @@
       "source": ""
     },
     {
+      "date": "2027-10-17",
+      "name": "Team Wepa 5Que and 10Que",
+      "dist": "10K/5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/208500",
+      "source": ""
+    },
+    {
       "date": "2027-10-24",
       "name": "Day of the Dead 5K & Half Marathon",
       "dist": "HM/5K",
@@ -1311,6 +1455,22 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/67937",
+      "source": ""
+    },
+    {
+      "date": "2027-11-06",
+      "name": "Care For the Homeless Awareness 5K Run/Walk",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/205479",
+      "source": ""
+    },
+    {
+      "date": "2027-11-06",
+      "name": "Brooklyn Free Clinic 5K Run/Walk",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/206038",
       "source": ""
     },
     {
@@ -1339,6 +1499,14 @@
     },
     {
       "date": "2027-11-13",
+      "name": "Miles for Midwives 5K",
+      "dist": "10K/5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/205475",
+      "source": ""
+    },
+    {
+      "date": "2027-11-13",
       "name": "CrimsonRise Waterfront Run/Roll/Walk",
       "dist": "5K/1M",
       "loc": "Staten Island",
@@ -1351,6 +1519,14 @@
       "dist": "4M",
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/205448",
+      "source": ""
+    },
+    {
+      "date": "2027-11-20",
+      "name": "Stuytown Turkey Trot 5K",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/208507",
       "source": ""
     },
     {
