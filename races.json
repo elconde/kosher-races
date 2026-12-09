@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:15:16Z",
+  "generated": "2026-12-09T19:29:38Z",
   "races": [
     {
       "date": "2026-12-12",
@@ -791,6 +791,14 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/198680",
+      "source": ""
+    },
+    {
+      "date": "2027-05-15",
+      "name": "Run for Breast Cancer 5K/10K/13.1 NYC",
+      "dist": "HM/10K/5K/1M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/208578",
       "source": ""
     },
     {
