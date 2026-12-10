@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T19:29:38Z",
+  "generated": "2026-12-10T21:27:36Z",
   "races": [
     {
       "date": "2026-12-12",
@@ -1567,6 +1567,14 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/130126",
+      "source": ""
+    },
+    {
+      "date": "2027-11-30",
+      "name": "World AIDS Marathon",
+      "dist": "Marathon/HM/10K/5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/164180",
       "source": ""
     },
     {
