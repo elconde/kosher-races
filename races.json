@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10T21:27:36Z",
+  "generated": "2026-12-12T21:07:06Z",
   "races": [
     {
       "date": "2026-12-12",
@@ -263,6 +263,14 @@
       "dist": "10K/5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/179948",
+      "source": ""
+    },
+    {
+      "date": "2027-02-13",
+      "name": "Cupids Chase 5K Queens",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/208609",
       "source": ""
     },
     {
@@ -555,6 +563,14 @@
     },
     {
       "date": "2027-04-17",
+      "name": "Dock Street School Autism Acceptance 5K",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/137167",
+      "source": ""
+    },
+    {
+      "date": "2027-04-17",
       "name": "Walk for Resilience 5K Run/Walk",
       "dist": "5K",
       "loc": "Brooklyn",
@@ -599,14 +615,6 @@
       "dist": "5K",
       "loc": "Bronx",
       "url": "https://www.runningintheusa.com/details/15275",
-      "source": ""
-    },
-    {
-      "date": "2027-04-24",
-      "name": "Dock Street School Autism Acceptance 5K",
-      "dist": "5K",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/137167",
       "source": ""
     },
     {
@@ -863,6 +871,14 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/184378",
+      "source": ""
+    },
+    {
+      "date": "2027-05-29",
+      "name": "NYC AAPI 5K",
+      "dist": "5K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/208627",
       "source": ""
     },
     {
