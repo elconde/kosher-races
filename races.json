@@ -1,38 +1,6 @@
 {
-  "generated": "2026-12-12T21:07:06Z",
+  "generated": "2026-12-13T20:26:42Z",
   "races": [
-    {
-      "date": "2026-12-12",
-      "name": "NYRR Frosty 5K",
-      "dist": "5K",
-      "loc": "Manhattan",
-      "url": "https://www.runningintheusa.com/details/12691",
-      "source": "NYRR"
-    },
-    {
-      "date": "2026-12-12",
-      "name": "Running of the Bulls",
-      "dist": "5K",
-      "loc": "Bronx",
-      "url": "https://www.runningintheusa.com/details/149586",
-      "source": ""
-    },
-    {
-      "date": "2026-12-12",
-      "name": "Brooklyn Bridge parkrun",
-      "dist": "5K",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/195019",
-      "source": ""
-    },
-    {
-      "date": "2026-12-12",
-      "name": "NSRF Twas the Night B4 5K",
-      "dist": "5K",
-      "loc": "Queens",
-      "url": "https://www.runningintheusa.com/details/133977",
-      "source": ""
-    },
     {
       "date": "2026-12-13",
       "name": "NYCRUNS Big Apple Half Marathon",
@@ -55,6 +23,14 @@
       "dist": "10K",
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/205297",
+      "source": ""
+    },
+    {
+      "date": "2026-12-19",
+      "name": "Brooklyn Bridge parkrun",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/195019",
       "source": ""
     },
     {
@@ -555,6 +531,14 @@
     },
     {
       "date": "2027-04-11",
+      "name": "Run As One",
+      "dist": "4M/1.4M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/31236",
+      "source": "NYRR"
+    },
+    {
+      "date": "2027-04-11",
       "name": "NYCRUNS Prospect Park 5K",
       "dist": "5K",
       "loc": "Brooklyn",
@@ -607,14 +591,6 @@
       "dist": "5K",
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/141670",
-      "source": ""
-    },
-    {
-      "date": "2027-04-24",
-      "name": "Run For The Wild",
-      "dist": "5K",
-      "loc": "Bronx",
-      "url": "https://www.runningintheusa.com/details/15275",
       "source": ""
     },
     {
@@ -927,6 +903,22 @@
       "dist": "5M/5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/194829",
+      "source": ""
+    },
+    {
+      "date": "2027-06-12",
+      "name": "Sunrise Marathon NYC",
+      "dist": "HM/10K/5K/1M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/209689",
+      "source": ""
+    },
+    {
+      "date": "2027-06-12",
+      "name": "Sunrise Marathon NYC Central",
+      "dist": "HM/10K/5K/1M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/209690",
       "source": ""
     },
     {
@@ -1552,6 +1544,14 @@
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/208507",
       "source": ""
+    },
+    {
+      "date": "2027-11-20",
+      "name": "NYCRUNS Great Gobble 5K",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/198391",
+      "source": "NYCRUNS"
     },
     {
       "date": "2027-11-21",
