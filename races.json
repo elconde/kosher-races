@@ -1,22 +1,6 @@
 {
-  "generated": "2026-12-13T20:26:42Z",
+  "generated": "2026-12-14T23:35:54Z",
   "races": [
-    {
-      "date": "2026-12-13",
-      "name": "NYCRUNS Big Apple Half Marathon",
-      "dist": "HM",
-      "loc": "Manhattan",
-      "url": "https://www.runningintheusa.com/details/29872",
-      "source": "NYCRUNS"
-    },
-    {
-      "date": "2026-12-13",
-      "name": "Miles for Mark 5K",
-      "dist": "5K",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/206290",
-      "source": ""
-    },
     {
       "date": "2026-12-19",
       "name": "The Great New York City 10K",
@@ -1599,6 +1583,14 @@
       "dist": "5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/58996",
+      "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "NYCRUNS Big Apple Half Marathon",
+      "dist": "HM",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/29872",
       "source": "NYCRUNS"
     }
   ],
