@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:38:33Z",
+  "generated": "2026-12-16T16:21:12Z",
   "races": [
     {
       "date": "2026-12-19",
@@ -587,6 +587,14 @@
     },
     {
       "date": "2027-04-24",
+      "name": "Run For The Wild",
+      "dist": "Race",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/15275",
+      "source": ""
+    },
+    {
+      "date": "2027-04-24",
       "name": "Less Popular Brooklyn Half Marathon",
       "dist": "HM",
       "loc": "Brooklyn",
@@ -1151,6 +1159,14 @@
       "dist": "HM/5M",
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/89728",
+      "source": ""
+    },
+    {
+      "date": "2027-08-07",
+      "name": "Run Together Against Breast Cancer 5K/10K/13.1 NYC",
+      "dist": "HM/10K/5K/1M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/209784",
       "source": ""
     },
     {
