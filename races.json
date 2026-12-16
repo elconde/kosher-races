@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T23:35:54Z",
+  "generated": "2026-12-16T01:38:33Z",
   "races": [
     {
       "date": "2026-12-19",
@@ -467,6 +467,14 @@
     },
     {
       "date": "2027-04-03",
+      "name": "NYCRUNS Spring Fling 10K",
+      "dist": "10K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/23329",
+      "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-04-03",
       "name": "The Glue Loop",
       "dist": "3.4M",
       "loc": "Brooklyn",
@@ -704,6 +712,14 @@
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/194799",
       "source": ""
+    },
+    {
+      "date": "2027-05-08",
+      "name": "NYCRUNS Summer Loving 10K",
+      "dist": "10K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/168169",
+      "source": "NYCRUNS"
     },
     {
       "date": "2027-05-08",
@@ -1024,6 +1040,14 @@
       "loc": "Staten Island",
       "url": "https://www.runningintheusa.com/details/184486",
       "source": ""
+    },
+    {
+      "date": "2027-06-26",
+      "name": "NYCRUNS Queens Ice Cream Social 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/139246",
+      "source": "NYCRUNS"
     },
     {
       "date": "2027-06-27",
@@ -1592,6 +1616,14 @@
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/29872",
       "source": "NYCRUNS"
+    },
+    {
+      "date": "2027-12-11",
+      "name": "NSRF Twas the Night B4 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/133977",
+      "source": ""
     }
   ],
   "hag_dates": {
