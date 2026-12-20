@@ -1,44 +1,20 @@
 {
-  "generated": "2026-12-19T11:05:29Z",
+  "generated": "2026-12-20T11:15:42Z",
   "races": [
-    {
-      "date": "2026-12-19",
-      "name": "The Great New York City 10K",
-      "dist": "10K",
-      "loc": "Manhattan",
-      "url": "https://www.runningintheusa.com/details/205297",
-      "source": ""
-    },
-    {
-      "date": "2026-12-19",
-      "name": "Brooklyn Bridge parkrun",
-      "dist": "5K",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/195019",
-      "source": ""
-    },
-    {
-      "date": "2026-12-19",
-      "name": "Ugly Sweater 5K and HM",
-      "dist": "HM/5K",
-      "loc": "Brooklyn",
-      "url": "https://www.runningintheusa.com/details/133973",
-      "source": ""
-    },
-    {
-      "date": "2026-12-19",
-      "name": "Santa Suit Grinch Fun Run",
-      "dist": "5K",
-      "loc": "Queens",
-      "url": "https://www.runningintheusa.com/details/146144",
-      "source": ""
-    },
     {
       "date": "2026-12-20",
       "name": "Holiday Half Marathon",
       "dist": "HM",
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/28130",
+      "source": ""
+    },
+    {
+      "date": "2026-12-26",
+      "name": "Brooklyn Bridge parkrun",
+      "dist": "5K",
+      "loc": "Brooklyn",
+      "url": "https://www.runningintheusa.com/details/195019",
       "source": ""
     },
     {
