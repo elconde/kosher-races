@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22T13:00:29Z",
+  "generated": "2026-12-23T12:45:26Z",
   "races": [
     {
       "date": "2026-12-26",
@@ -587,6 +587,14 @@
     },
     {
       "date": "2027-04-25",
+      "name": "Women's Half Marathon",
+      "dist": "HM/5.8M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/11649",
+      "source": "NYRR"
+    },
+    {
+      "date": "2027-04-25",
       "name": "NYCRUNS Brooklyn Half Marathon",
       "dist": "HM",
       "loc": "Brooklyn",
@@ -640,6 +648,14 @@
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/36560",
       "source": ""
+    },
+    {
+      "date": "2027-05-01",
+      "name": "NYRR Mindful 5K",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/166495",
+      "source": "NYRR"
     },
     {
       "date": "2027-05-01",
@@ -731,6 +747,14 @@
     },
     {
       "date": "2027-05-09",
+      "name": "Crotona Park 5K",
+      "dist": "5K",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/139765",
+      "source": ""
+    },
+    {
+      "date": "2027-05-09",
       "name": "Brooklyn Mother's Day Half",
       "dist": "HM/10K/5K",
       "loc": "Brooklyn",
@@ -795,6 +819,14 @@
     },
     {
       "date": "2027-05-16",
+      "name": "Chasing Memphis - A Legacy Run",
+      "dist": "10K/5K/1M",
+      "loc": "Bronx",
+      "url": "https://www.runningintheusa.com/details/197681",
+      "source": ""
+    },
+    {
+      "date": "2027-05-16",
       "name": "Jodi Merendino Bencivenga Run",
       "dist": "5K",
       "loc": "Staten Island",
@@ -815,14 +847,6 @@
       "dist": "HM/5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/184377",
-      "source": ""
-    },
-    {
-      "date": "2027-05-24",
-      "name": "Young Israel of Jamaica Estates L'Chaim 5K for Israel",
-      "dist": "5K",
-      "loc": "Queens",
-      "url": "https://www.runningintheusa.com/details/184378",
       "source": ""
     },
     {
@@ -847,6 +871,14 @@
       "dist": "5K",
       "loc": "Brooklyn",
       "url": "https://www.runningintheusa.com/details/142963",
+      "source": ""
+    },
+    {
+      "date": "2027-05-31",
+      "name": "Young Israel of Jamaica Estates L'Chaim 5K for Israel",
+      "dist": "5K",
+      "loc": "Queens",
+      "url": "https://www.runningintheusa.com/details/184378",
       "source": ""
     },
     {
