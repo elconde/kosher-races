@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T12:45:26Z",
+  "generated": "2026-12-24T12:51:24Z",
   "races": [
     {
       "date": "2026-12-26",
@@ -850,6 +850,14 @@
       "source": ""
     },
     {
+      "date": "2027-05-23",
+      "name": "Michael Hanly 5K",
+      "dist": "5K",
+      "loc": "Staten Island",
+      "url": "https://www.runningintheusa.com/details/196504",
+      "source": ""
+    },
+    {
       "date": "2027-05-29",
       "name": "NYC AAPI 5K",
       "dist": "5K",
@@ -888,6 +896,14 @@
       "loc": "Manhattan",
       "url": "https://www.runningintheusa.com/details/184480",
       "source": ""
+    },
+    {
+      "date": "2027-06-05",
+      "name": "NYRR New York Mini 10K",
+      "dist": "10K",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/12210",
+      "source": "NYRR"
     },
     {
       "date": "2027-06-05",
