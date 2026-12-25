@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T12:51:24Z",
+  "generated": "2026-12-25T12:42:21Z",
   "races": [
     {
       "date": "2026-12-26",
@@ -1075,6 +1075,14 @@
     },
     {
       "date": "2027-06-27",
+      "name": "Achilles Hope & Possibility 4 Mile Run",
+      "dist": "4M",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/12212",
+      "source": "NYRR"
+    },
+    {
+      "date": "2027-06-27",
       "name": "Flushing NYC Half",
       "dist": "HM/10K/5K",
       "loc": "Queens",
@@ -1655,6 +1663,14 @@
       "dist": "5K",
       "loc": "Queens",
       "url": "https://www.runningintheusa.com/details/133977",
+      "source": ""
+    },
+    {
+      "date": "2027-12-19",
+      "name": "Holiday Half Marathon",
+      "dist": "HM",
+      "loc": "Manhattan",
+      "url": "https://www.runningintheusa.com/details/28130",
       "source": ""
     }
   ],
